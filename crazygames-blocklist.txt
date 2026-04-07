@@ -1,0 +1,7 @@
+! Title: CrazyGames Blocklist
+! Description: Blocks crazygames.com and all its subdomains.
+! Version: 1.0.0
+! Last modified: Wednesday, 8 April 2026
+! Expires: 7 days
+
+||crazygames.com^
